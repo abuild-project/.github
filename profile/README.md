@@ -36,6 +36,15 @@ definitions, inspect types, and check file diagnostics in your project view.
 [Releases](https://github.com/abuild-project/ada-mcp-server/releases) ·
 [Contributing](https://github.com/abuild-project/ada-mcp-server/blob/main/doc/development.md)
 
+### [Ada Style](https://github.com/abuild-project/ada-style)
+
+Check the source layout of Ada code with Libadalang and a rule profile kept in
+your project. Compare against a Git base to report only new findings.
+
+**[Documentation](https://github.com/abuild-project/ada-style#readme)** ·
+[Rule examples](https://github.com/abuild-project/ada-style/blob/main/doc/rule-examples.md) ·
+[Contributing](https://github.com/abuild-project/ada-style#contributing)
+
 ## Get involved
 
 Open bug reports and proposals in the relevant project repository. For
