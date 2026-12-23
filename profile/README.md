@@ -42,7 +42,7 @@ Check the source layout of Ada code with Libadalang and a rule profile kept in
 your project. Compare against a Git base to report only new findings.
 
 **[Documentation](https://github.com/abuild-project/ada-style#readme)** ·
-[Rule examples](https://github.com/abuild-project/ada-style/blob/main/doc/rule-examples.md) ·
+[Releases](https://github.com/abuild-project/ada-style/releases) ·
 [Contributing](https://github.com/abuild-project/ada-style#contributing)
 
 ## Get involved
